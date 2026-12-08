@@ -1,0 +1,20 @@
+{
+  "name": "centro-de-midia-app",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Centro de Mídia no celular (Android), sem servidor: dados só no aparelho.",
+  "scripts": {
+    "montar": "python3 montar_app.py",
+    "sincronizar": "python3 montar_app.py && npx cap sync android",
+    "apk": "python3 montar_app.py && npx cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/app": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/preferences": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
