@@ -1,0 +1,24 @@
+{
+  "appId": "app.nikolae.centrodemidia",
+  "appName": "Centro de Mídia",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "letterboxd.com",
+      "*.letterboxd.com",
+      "backloggd.com",
+      "*.backloggd.com",
+      "albumoftheyear.org",
+      "*.albumoftheyear.org"
+    ]
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
+    "CapacitorCookies": {
+      "enabled": true
+    }
+  }
+}
